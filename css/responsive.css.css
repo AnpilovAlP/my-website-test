@@ -1,0 +1,320 @@
+/* ===== RESPONSIVE STYLES - OPTIMIZED AND MERGED ===== */
+
+/* Большие планшеты и маленькие десктопы (1100px) */
+@media (max-width: 1100px) {
+    .hero h1 {
+        font-size: 2.8rem;
+    }
+    
+    .section-title {
+        font-size: 2rem;
+    }
+    
+    .modal-content.roi-modal {
+        max-width: 90%;
+    }
+}
+
+/* Планшеты (1024px) */
+@media (max-width: 1024px) {
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    
+    .footer-content {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .about-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+}
+
+/* Планшеты (900px) */
+@media (max-width: 900px) {
+    .hero-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .history-timeline::before {
+        left: 20px;
+    }
+    
+    .timeline-item {
+        width: 100%;
+        padding-left: 40px !important;
+        padding-right: 0 !important;
+        text-align: left !important;
+        margin-left: 0 !important;
+    }
+    
+    .process-timeline::before {
+        left: 25px;
+    }
+    
+    .step-number {
+        width: 50px;
+        height: 50px;
+        font-size: 20px;
+        margin-right: 20px;
+    }
+}
+
+/* Планшеты (768px) */
+@media (max-width: 768px) {
+    .mobile-menu-btn {
+        display: block;
+    }
+    
+    nav ul {
+        display: none;
+        position: fixed;
+        top: 80px;
+        left: 0;
+        width: 100%;
+        flex-direction: column;
+        background-color: var(--white);
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        padding: 20px 0;
+        z-index: 1000;
+    }
+    
+    nav ul.active {
+        display: flex;
+    }
+    
+    nav ul li {
+        width: 100%;
+        text-align: center;
+    }
+    
+    nav a {
+        display: block;
+        padding: 15px;
+    }
+    
+    .nav-cta {
+        margin: 20px auto 0;
+        width: 80%;
+        text-align: center;
+    }
+    
+    .language-selector {
+        margin: 10px auto;
+        width: 80%;
+    }
+    
+    main {
+        margin-top: 140px;
+    }
+    
+    .hero {
+        padding: 100px 0 60px;
+    }
+    
+    .hero h1 {
+        font-size: 2.3rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1.2rem;
+    }
+    
+    .btn-container {
+        flex-direction: column;
+        gap: 15px;
+        align-items: center;
+    }
+    
+    .btn-secondary {
+        margin-left: 0;
+    }
+    
+    .form-grid,
+    .roi-inputs {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+    
+    .result-stats {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+    
+    .service-card.featured {
+        transform: none;
+    }
+    
+    .aace-rp-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    /* ИИ-агент на мобильных */
+    #ai-agent-widget {
+        bottom: 140px;
+        right: 15px;
+    }
+    
+    #ai-agent-window {
+        width: calc(100vw - 30px);
+        right: -5px;
+    }
+    
+    /* Стили для таблиц на мобильных */
+    .aace-table-container {
+        margin: 15px -20px;
+        border-radius: 0;
+    }
+    
+    .aace-table {
+        font-size: 0.85rem;
+    }
+    
+    .aace-table th,
+    .aace-table td {
+        padding: 10px 8px;
+    }
+}
+
+/* Мобильные (576px) */
+@media (max-width: 576px) {
+    .hero-stats,
+    .services-grid,
+    .cases-grid,
+    .solutions-grid,
+    .academy-courses-grid,
+    .tools-grid,
+    .testimonials-grid,
+    .when-apply-grid,
+    .business-proposal-grid,
+    .methodology-grid,
+    .summary-results {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .hero {
+        padding: 80px 0 40px;
+    }
+    
+    .section {
+        padding: 60px 0;
+    }
+    
+    .calculator-form {
+        padding: 25px 20px;
+        margin: 20px auto;
+    }
+    
+    .modal-content {
+        padding: 25px 20px;
+        width: 95%;
+    }
+    
+    #chat-window,
+    #callback-form {
+        width: calc(100vw - 40px);
+        right: 10px;
+    }
+    
+    .aace-filters {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .aace-filter-btn {
+        width: 100%;
+        text-align: center;
+    }
+    
+    .btn {
+        padding: 14px 30px;
+        font-size: 1rem;
+        width: 100%;
+    }
+    
+    .result-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    
+    .cases-filters {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .filter-btn {
+        width: 100%;
+        text-align: center;
+    }
+    
+    /* Стили для фото руководителя на мобильных */
+    .leader-photo-container {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .leader-photo {
+        margin: 0 auto 20px;
+        width: 150px;
+        height: 150px;
+    }
+}
+
+/* Очень маленькие мобильные (480px) */
+@media (max-width: 480px) {
+    .hero h1 {
+        font-size: 1.8rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1rem;
+    }
+    
+    .stat-number {
+        font-size: 2rem;
+    }
+    
+    .section-title {
+        font-size: 1.6rem;
+    }
+    
+    .card-title {
+        font-size: 1.3rem;
+    }
+    
+    .calculator-steps .step {
+        padding: 8px 12px;
+        font-size: 0.9rem;
+    }
+    
+    /* Фиксированные виджеты на очень маленьких экранах */
+    #ai-agent-widget,
+    #callback-widget,
+    #chat-widget {
+        bottom: 10px;
+        right: 10px;
+    }
+    
+    #ai-agent-button,
+    #callback-button,
+    #chat-button {
+        width: 50px;
+        height: 50px;
+        font-size: 1.2rem;
+    }
+    
+    #ai-agent-widget {
+        bottom: 70px;
+    }
+    
+    #callback-widget {
+        bottom: 130px;
+    }
+}
